@@ -36,6 +36,26 @@ li {
   display: flex;
   align-items: center;
   gap: 10px;
+  background: #fff;
+}
+
+li.dragging {
+  opacity: 0.6;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.drag-handle {
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+  border-radius: 6px;
+  cursor: grab;
+  padding: 2px 6px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
 }
 
 li span {
